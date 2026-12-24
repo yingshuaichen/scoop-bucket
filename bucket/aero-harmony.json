@@ -1,0 +1,38 @@
+{
+    "version": "0.3.1",
+    "description": "Pure-Go HarmonyOS NEXT (API 12+) control engine, uitest daemon RPC, ArkWeb CDP & 23-tool MCP server",
+    "homepage": "https://github.com/yingshuaichen/aero-harmony",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yingshuaichen/aero-harmony/releases/download/v0.3.1/aero-harmony-v0.3.1-windows-amd64.zip",
+            "hash": "32f64283c2fa7a3b0786ea8c14a6c02e08a6283d6ae58eda631783c57246e0ab"
+        },
+        "arm64": {
+            "url": "https://github.com/yingshuaichen/aero-harmony/releases/download/v0.3.1/aero-harmony-v0.3.1-windows-arm64.zip",
+            "hash": "407ad0e330b991ad914151e4af160fe218ea43253ac572425b6ba697fd49357a"
+        }
+    },
+    "bin": "aero-harmony.exe",
+    "checkver": {
+        "github": "https://github.com/yingshuaichen/aero-harmony"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yingshuaichen/aero-harmony/releases/download/v$version/aero-harmony-v$version-windows-amd64.zip",
+                "hash": {
+                    "url": "https://github.com/yingshuaichen/aero-harmony/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/yingshuaichen/aero-harmony/releases/download/v$version/aero-harmony-v$version-windows-arm64.zip",
+                "hash": {
+                    "url": "https://github.com/yingshuaichen/aero-harmony/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            }
+        }
+    }
+}

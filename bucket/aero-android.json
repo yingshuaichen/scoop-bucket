@@ -1,0 +1,38 @@
+{
+    "version": "0.3.1",
+    "description": "Pure-Go 6-in-1 Android engine: ADB Smart Socket, 60fps Scrcpy pool, zero-install aero-u2.dex & 24-tool MCP server",
+    "homepage": "https://github.com/yingshuaichen/aero-android",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yingshuaichen/aero-android/releases/download/v0.3.1/aero-android-v0.3.1-windows-amd64.zip",
+            "hash": "4c577e30e3cf14c5044806a75926a69c8e16ad7cdfc17f261d968d74df5a5e5f"
+        },
+        "arm64": {
+            "url": "https://github.com/yingshuaichen/aero-android/releases/download/v0.3.1/aero-android-v0.3.1-windows-arm64.zip",
+            "hash": "7cc1e13939992253b5770dc58cde623a1e00138bb9d4442a510625b9277ac651"
+        }
+    },
+    "bin": "aero-android.exe",
+    "checkver": {
+        "github": "https://github.com/yingshuaichen/aero-android"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yingshuaichen/aero-android/releases/download/v$version/aero-android-v$version-windows-amd64.zip",
+                "hash": {
+                    "url": "https://github.com/yingshuaichen/aero-android/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/yingshuaichen/aero-android/releases/download/v$version/aero-android-v$version-windows-arm64.zip",
+                "hash": {
+                    "url": "https://github.com/yingshuaichen/aero-android/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            }
+        }
+    }
+}

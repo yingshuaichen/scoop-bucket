@@ -1,0 +1,38 @@
+{
+    "version": "0.3.2",
+    "description": "Pure-Go iOS 15-27+ & Xcode Simulator control engine, 60fps remote pool, CLI & 23-tool MCP server",
+    "homepage": "https://github.com/yingshuaichen/aero-ios",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yingshuaichen/aero-ios/releases/download/v0.3.2/aero-ios-v0.3.2-windows-amd64.zip",
+            "hash": "080c83397bbaf6e1d909c3fcc06727fc7ed364fa4a7385a9c5abdf63fab73548"
+        },
+        "arm64": {
+            "url": "https://github.com/yingshuaichen/aero-ios/releases/download/v0.3.2/aero-ios-v0.3.2-windows-arm64.zip",
+            "hash": "660924c9e8599d9f0e5fb7a3e6bcba64ba3dbd6008af5df1a116fff713377bf4"
+        }
+    },
+    "bin": "aero-ios.exe",
+    "checkver": {
+        "github": "https://github.com/yingshuaichen/aero-ios"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yingshuaichen/aero-ios/releases/download/v$version/aero-ios-v$version-windows-amd64.zip",
+                "hash": {
+                    "url": "https://github.com/yingshuaichen/aero-ios/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/yingshuaichen/aero-ios/releases/download/v$version/aero-ios-v$version-windows-arm64.zip",
+                "hash": {
+                    "url": "https://github.com/yingshuaichen/aero-ios/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            }
+        }
+    }
+}
