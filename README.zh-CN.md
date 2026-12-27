@@ -16,4 +16,9 @@ scoop install aerotest
 scoop install aero-ios
 scoop install aero-harmony
 scoop install aero-android
+
+# Bary 三档原生 Rust 3D / CAD / 电影级路径追踪渲染引擎 (v2.5.0)
+scoop install bary-lite   # < 850 KiB 无 GPU 纯 CPU 路径追踪 + STEP/SVG + 精简 MCP
+scoop install bary        # 3.67 MiB DX12/Vulkan GPU 路径追踪 + ReSTIR DI + MCP
+scoop install bary-pro    # GPU 路径追踪 + Intel OIDN 2.x 降噪加载器
 ```
