@@ -1,12 +1,12 @@
 {
-    "version": "2.5.10",
+    "version": "2.5.15",
     "description": "Sub-850 KiB zero-GPU Rust CAD engine, multi-core CPU path tracer, STEP/SVG exporter & Slim MCP",
     "homepage": "https://bary-lab.github.io/bary/",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bary-lab/bary/releases/download/v2.5.10/bary-lite-windows-x86_64.zip",
-            "hash": "3b9d93c59c1500b23be707024c2acaaa40f70c8d63eb8d39abd7740135e43425"
+            "url": "https://github.com/bary-lab/bary/releases/download/v2.5.15/bary-lite-windows-x86_64.zip",
+            "hash": "d058ec8de4618dd9abd94f6344fd92337994d57e19bba6a6c86f7eccfb28a064"
         }
     },
     "bin": "bary-lite.exe",

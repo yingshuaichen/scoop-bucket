@@ -1,12 +1,12 @@
 {
-    "version": "2.5.10",
+    "version": "2.5.15",
     "description": "Headless Rust GPU cinema path tracer with Intel OpenImageDenoise 2.x loader & AI-native MCP server",
     "homepage": "https://bary-lab.github.io/bary/",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bary-lab/bary/releases/download/v2.5.10/bary-pro-windows-x86_64.zip",
-            "hash": "4a7a185f98246e9557c793ed931efb7519a24f2f431e9475b92990435b769950"
+            "url": "https://github.com/bary-lab/bary/releases/download/v2.5.15/bary-pro-windows-x86_64.zip",
+            "hash": "6d6fab45444586f84ea3013f12fd2d57958ce9e8b6e4e569831ee4f0a19fc221"
         }
     },
     "bin": "bary-pro.exe",
