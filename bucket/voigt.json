@@ -1,0 +1,32 @@
+{
+    "version": "3.3.0",
+    "description": "Pure-Rust zero-unsafe 3D Finite Element Analysis (FEA) engine (STEP AP242, orthotropic, J2 plasticity, nonlinear, FRF, topopt)",
+    "homepage": "https://github.com/bary-lab/voigt",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bary-lab/voigt/releases/download/v3.3.0/voigt-v3.3.0-windows-x86_64.exe",
+            "hash": "9d3ab7aee7549ac997dc03867471910ff5a24d17ee72d331d2d96b4da1af0ada"
+        }
+    },
+    "bin": [
+        [
+            "voigt-v3.3.0-windows-x86_64.exe",
+            "voigt"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/bary-lab/voigt"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bary-lab/voigt/releases/download/v$version/voigt-v$version-windows-x86_64.exe",
+                "hash": {
+                    "url": "https://github.com/bary-lab/voigt/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            }
+        }
+    }
+}
