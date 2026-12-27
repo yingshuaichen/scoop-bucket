@@ -1,12 +1,12 @@
 {
-    "version": "3.3.0",
-    "description": "AI-native pure-Rust GPU hydraulic erosion terrain & open-world generator (wgpu, GeoTIFF, UE5 tiling & MCP)",
+    "version": "3.4.0",
+    "description": "AI-native zero-unsafe pure-Rust GPU hydraulic erosion terrain & open-world generator (wgpu, 3D volumetric, GeoJSON, GeoTIFF & MCP)",
     "homepage": "https://github.com/bary-lab/strath",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bary-lab/strath/releases/download/v3.3.0/strath-windows-x86_64.exe",
-            "hash": "74a430fa0ce145d06521d1424e73bdebe8297bcfa68bf2bcc52c814317a3d98d"
+            "url": "https://github.com/bary-lab/strath/releases/download/v3.4.0/strath-windows-x86_64.exe",
+            "hash": "2b1f5e67510cd66bb64154dde3a8ac6008d1fcd2d14d362c0890804630259f9e"
         }
     },
     "bin": [
