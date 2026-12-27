@@ -1,0 +1,32 @@
+{
+    "version": "4.3.0",
+    "description": "Pure-Rust AI-native headless 2D skeletal mesh deformation, Live2D clipping/params, WAV lip-sync & Spine 4.2 engine",
+    "homepage": "https://github.com/bary-lab/tendo",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bary-lab/tendo/releases/download/v4.3.0/tendo-v4.3.0-windows-x86_64.exe",
+            "hash": "5efe793f6cad60ec8df2c35018cec7812e193b2c6f55968e1d70e07a7e90f0b8"
+        }
+    },
+    "bin": [
+        [
+            "tendo-v4.3.0-windows-x86_64.exe",
+            "tendo"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/bary-lab/tendo"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bary-lab/tendo/releases/download/v$version/tendo-v$version-windows-x86_64.exe",
+                "hash": {
+                    "url": "https://github.com/bary-lab/tendo/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            }
+        }
+    }
+}
