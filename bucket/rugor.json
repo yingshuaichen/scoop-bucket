@@ -1,0 +1,27 @@
+{
+    "version": "1.1.0",
+    "description": "AI-native pure-Rust GPU/CPU procedural 4K PBR material node engine (wgpu, MaterialX, glTF, EXR & MCP)",
+    "homepage": "https://github.com/bary-lab/rugor",
+    "license": "MIT OR Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bary-lab/rugor/releases/download/v1.1.0/rugor-windows-x86_64.zip",
+            "hash": "a652194a28505cf2c7fee13196cd67316fbe1508b7dc03e55844d6e03114b110"
+        }
+    },
+    "bin": "rugor.exe",
+    "checkver": {
+        "github": "https://github.com/bary-lab/rugor"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bary-lab/rugor/releases/download/v$version/rugor-windows-x86_64.zip",
+                "hash": {
+                    "url": "https://github.com/bary-lab/rugor/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+\\*?$basename"
+                }
+            }
+        }
+    }
+}
