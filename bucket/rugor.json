@@ -1,12 +1,12 @@
 {
-    "version": "1.3.0",
-    "description": "AI-native zero-unsafe pure-Rust GPU/CPU 4K procedural PBR & photo-to-PBR material engine (wgpu, MaterialX, glTF, EXR & MCP)",
+    "version": "1.4.0",
+    "description": "AI-native zero-unsafe pure-Rust GPU/CPU 4K/8K procedural PBR & photo-to-PBR material engine (wgpu, OpenUSD, MaterialX, glTF, EXR & MCP)",
     "homepage": "https://github.com/bary-lab/rugor",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bary-lab/rugor/releases/download/v1.3.0/rugor-windows-x86_64.zip",
-            "hash": "630bc619ddda39079221169f547b4412b534cd49a44a3e1559cb7b42381b6457"
+            "url": "https://github.com/bary-lab/rugor/releases/download/v1.4.0/rugor-windows-x86_64.zip",
+            "hash": "2bd4ba523d3fd48742a282ddc20a0616dc094f69467ecd6375b89648ed0f3d5d"
         }
     },
     "bin": "rugor.exe",
