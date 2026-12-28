@@ -1,17 +1,17 @@
 {
-    "version": "2.4.0",
+    "version": "2.5.0",
     "description": "AI-native zero-dependency pure-Rust closed-loop hardware EDA engine (SPICE, PCB, Gerber/KiCad, panel, 3D GLB & MCP)",
     "homepage": "https://github.com/bary-lab/kirch",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bary-lab/kirch/releases/download/v2.4.0/kirch-v2.4.0-windows-x86_64.exe",
-            "hash": "da2a66979c19c304301c8351b8d3b17dcd96e257e9e158c1a8c73af68ff33ae8"
+            "url": "https://github.com/bary-lab/kirch/releases/download/v2.5.0/kirch-v2.5.0-windows-x86_64.exe",
+            "hash": "5f8da0bf6a77108f74a78c9eec8366d5bca9525a83cf83c154347d59d2916bac"
         }
     },
     "bin": [
         [
-            "kirch-v2.4.0-windows-x86_64.exe",
+            "kirch-v2.5.0-windows-x86_64.exe",
             "kirch"
         ]
     ],
