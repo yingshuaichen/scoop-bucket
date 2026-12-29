@@ -1,12 +1,12 @@
 {
-    "version": "2.5.67",
+    "version": "2.5.70",
     "description": "Headless 3.79 MiB Rust GPU cinema path tracer, parametric CAD engine & AI-native MCP server",
     "homepage": "https://bary-lab.github.io/bary/",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bary-lab/bary/releases/download/v2.5.67/bary-windows-x86_64.zip",
-            "hash": "94ca95fd74aca088e0bc916009a4aacbf68da6346e1cfe5c1531696a9b10f745"
+            "url": "https://github.com/bary-lab/bary/releases/download/v2.5.70/bary-windows-x86_64.zip",
+            "hash": "e40ce90ae166622624338b2f80184415e163b37364cd8a3c5bf1750c34b45c52"
         }
     },
     "bin": "bary.exe",
