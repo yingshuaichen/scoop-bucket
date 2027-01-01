@@ -1,5 +1,5 @@
 {
-    "version": "1.5.11",
+    "version": "1.5.12",
     "description": "Real-device verification studio & AI automation platform for Android, iOS & HarmonyOS NEXT",
     "homepage": "https://github.com/yingshuaichen/aerotest",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.11/aerotest-v1.5.11-windows-amd64.zip",
-            "hash": "70219428fe162c449e367a1e726761713d8663fdd3d5ed36cb371e54a002bfee"
+            "url": "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.12/aerotest-v1.5.12-windows-amd64.zip",
+            "hash": "b3eae1440dfe1f921ae773af37b78074666c936701ff0e071373ceef78c0b0bf"
         },
         "arm64": {
-            "url": "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.11/aerotest-v1.5.11-windows-arm64.zip",
-            "hash": "52b49e9a11698f90bd569c629dd970879ad87eef949de387720b030e09afabd6"
+            "url": "https://github.com/yingshuaichen/aerotest/releases/download/v1.5.12/aerotest-v1.5.12-windows-arm64.zip",
+            "hash": "e2a0b559956a279d8218b3a0c5f598fa689a4ae052ab0b6b12ec094aa7f832b6"
         }
     },
     "bin": [
